@@ -10,7 +10,8 @@
 @media (prefers-color-scheme: dark) { :root { --muted: #aaa; --line: #444; --accent: #8ab4f8; --warn: #f28b82; } }
 body { font: 16px/1.5 -apple-system, system-ui, "Segoe UI", sans-serif; margin: 0 auto; max-width: 46rem; padding: 0 1rem 3rem; }
 header { padding: 1.2rem 0 .4rem; border-bottom: 1px solid var(--line); }
-h1 { font-size: 1.5rem; margin: 0 0 .2rem; }
+h1 { font-size: 1.5rem; margin: 0 0 .2rem; display: flex; align-items: center; gap: .5rem; }
+h1 svg { flex: none; color: var(--accent); }
 .banner { font-size: .85rem; color: var(--muted); margin: .3rem 0 0; }
 .subscribe { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
 .subscribe a { border: 1px solid var(--line); border-radius: 6px; padding: .35rem .7rem; text-decoration: none; color: var(--accent); font-size: .95rem; }
@@ -24,6 +25,11 @@ h3 { font-size: 1rem; margin: 1.4rem 0 .2rem; color: var(--muted); font-weight: 
 .event p { margin: .25rem 0; }
 .event ul { margin: .25rem 0; padding-left: 1.1rem; }
 a { color: var(--accent); }
+.filter { margin: .2rem 0 .8rem; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.filter select { font: inherit; padding: .3rem .4rem; border: 1px solid var(--line); border-radius: 6px; background: transparent; color: inherit; max-width: 100%; }
+.filter-status { color: var(--muted); font-size: .9rem; }
+a.org { color: inherit; text-decoration: underline dotted; }
+[hidden] { display: none !important; }
 details summary { cursor: pointer; color: var(--accent); margin: .3rem 0; }
 iframe { width: 100%; height: 30rem; border: 1px solid var(--line); border-radius: 6px; }
 footer { margin-top: 2.5rem; font-size: .85rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: .8rem; }
@@ -31,7 +37,7 @@ footer { margin-top: 2.5rem; font-size: .85rem; color: var(--muted); border-top:
 </head>
 <body>
 <header>
-<h1>Aerospace Student Events (prototype)</h1>
+<h1><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c3 2.5 4.5 6 4.5 10.5L14.5 17h-5L7.5 12.5C7.5 8 9 4.5 12 2z"/><circle cx="12" cy="9.5" r="1.8"/><path d="M7.5 12.5L5 15.5l3 .5M16.5 12.5L19 15.5l-3 .5"/><path d="M10.5 19.5L12 22l1.5-2.5"/></svg>Aerospace Student Events (prototype)</h1>
 <p class="banner">Prototype for testing. Not an official University of Michigan or Aerospace Engineering publication.</p>
 </header>
 
@@ -40,113 +46,164 @@ footer { margin-top: 2.5rem; font-size: .85rem; color: var(--muted); border-top:
 <a href="events.ics">Download events.ics</a>
 <a href="events.json">events.json</a>
 </nav>
+<div class="filter" id="filter" hidden>
+<label for="org-filter">Show events from</label>
+<select id="org-filter">
+<option value="">All organizations</option>
+<option value="Aerospace Department">Aerospace Department</option>
+<option value="AIAA">AIAA</option>
+<option value="Applied Physics">Applied Physics</option>
+<option value="BLiSS">BLiSS</option>
+<option value="BSA">BSA</option>
+<option value="CLAWS">CLAWS</option>
+<option value="Department of Physics">Department of Physics</option>
+<option value="Khajra Rocketry">Khajra Rocketry</option>
+<option value="LUNA">LUNA</option>
+<option value="MathWorks">MathWorks</option>
+<option value="Michigan Aviators">Michigan Aviators</option>
+<option value="Sigma Gamma Tau">Sigma Gamma Tau</option>
+<option value="UrBME">UrBME</option>
+<option value="WAA">WAA</option>
+</select>
+<span class="filter-status" id="filter-status" aria-live="polite"></span>
+</div>
 
+<section class="group">
 <h2>This week</h2>
+
+<section class="day">
 <h3>Monday, December 7</h3>
-<div class="event">
+<div class="event" data-orgs="Applied Physics|Department of Physics">
 <div class="title">Measuring and Moving with Light: From Laser Sensing to Space Propulsion: Christopher M. Limbach, Assistant Professor in Aerospace Engineering, University of Michigan</div>
 <p class="meta">12 PM to 1 PM · West Hall, 340</p>
-<p class="hosts">Applied Physics, Department of Physics</p><p>Lecture / Discussion</p><p class="more"><a href="http://events.umich.edu/event/155299">Original announcement</a></p>
+<p class="hosts"><a class="org" href="?org=Applied%20Physics">Applied Physics</a>, <a class="org" href="?org=Department%20of%20Physics">Department of Physics</a></p><p>Lecture / Discussion</p><p class="more"><a href="http://events.umich.edu/event/155299">Original announcement</a></p>
 </div>
+</section>
+<p class="meta empty-filter" hidden>None from this organization.</p>
+</section>
+<section class="group">
 <h2>Past events</h2>
-<details>
-<summary>17 event(s) in the last 120 days, most recent first</summary>
+<details id="past">
+<summary>Events in the last 120 days, most recent first</summary>
+
+<section class="day">
 <h3>Friday, December 4</h3>
-<div class="event">
+<div class="event" data-orgs="WAA">
 <div class="title">Breakfast &amp; Breaking Barriers with Brittany Telander</div>
 <p class="meta">8 AM to 9 AM · FXB 3072</p>
-<p class="hosts">WAA</p><p>The last Breakfast and Breaking Barriers of the semester features Brittany Telander, Executive Director of the Aerospace Industry Association of Michigan Foundation.</p><p class="more"><a href="https://www.instagram.com/p/DgdXi0lJJ-v/">Original announcement</a></p>
+<p class="hosts"><a class="org" href="?org=WAA">WAA</a></p><p>The last Breakfast and Breaking Barriers of the semester features Brittany Telander, Executive Director of the Aerospace Industry Association of Michigan Foundation.</p><p class="more"><a href="https://www.instagram.com/p/DgdXi0lJJ-v/">Original announcement</a></p>
 </div>
+</section>
+<section class="day">
 <h3>Thursday, December 3</h3>
-<div class="event">
+<div class="event" data-orgs="LUNA">
 <div class="title">LUNA Movie Night</div>
 <p class="meta">6:30 PM · 1005 DOW</p>
-<p class="hosts">LUNA</p><p>LUNA hosts a cozy end-of-semester movie night with hot chocolate, snacks, and a film.</p><p class="more">Food: hot chocolate, snacks; winter-season treats</p><p class="more"><a href="https://www.instagram.com/p/DgX1rM_herq/">Original announcement</a></p>
+<p class="hosts"><a class="org" href="?org=LUNA">LUNA</a></p><p>LUNA hosts a cozy end-of-semester movie night with hot chocolate, snacks, and a film.</p><p class="more">Food: hot chocolate, snacks; winter-season treats</p><p class="more"><a href="https://www.instagram.com/p/DgX1rM_herq/">Original announcement</a></p>
 </div>
-<div class="event">
+<div class="event" data-orgs="BSA">
 <div class="title">Christmas GBM</div>
 <p class="meta">7 PM to 9 PM · IOE 1680</p>
-<p class="hosts">BSA</p><p>Black Students in Aerospace&#39;s holiday general body meeting with food, games, and holiday music.</p><p class="more">Food: COME ENJOY SOME FOOD, GAMES, AND HOLIDAY MUSIC WITH US</p><p class="more"><a href="https://www.instagram.com/p/DgdZb6XhLVo/">Original announcement</a></p>
+<p class="hosts"><a class="org" href="?org=BSA">BSA</a></p><p>Black Students in Aerospace&#39;s holiday general body meeting with food, games, and holiday music.</p><p class="more">Food: COME ENJOY SOME FOOD, GAMES, AND HOLIDAY MUSIC WITH US</p><p class="more"><a href="https://www.instagram.com/p/DgdZb6XhLVo/">Original announcement</a></p>
 </div>
+</section>
+<section class="day">
 <h3>Wednesday, December 2</h3>
-<div class="event cancelled">
+<div class="event cancelled" data-orgs="WAA">
 <div class="title">WAA Townhall <span class="status">CANCELLED</span></div>
 <p class="meta">6 PM to 7 PM · FRB 1060</p>
-<p class="hosts">WAA</p><p>End-of-semester Townhall with a semester recap, free dinner, merch handout and pickup, and elections for the next WAA Board.</p><p class="more">Food: free dinner</p><p class="more"><a href="https://www.instagram.com/p/DgVzbLnpgYl/">Original announcement</a></p>
+<p class="hosts"><a class="org" href="?org=WAA">WAA</a></p><p>End-of-semester Townhall with a semester recap, free dinner, merch handout and pickup, and elections for the next WAA Board.</p><p class="more">Food: free dinner</p><p class="more"><a href="https://www.instagram.com/p/DgVzbLnpgYl/">Original announcement</a></p>
 </div>
-<div class="event">
+<div class="event" data-orgs="AIAA">
 <div class="title">Aircraft Certification and Compliance</div>
 <p class="meta">6:30 PM to 7:30 PM · FXB 1032</p>
-<p class="hosts">AIAA</p><p>Corey Marshall, Gulfstream lead engineer and FAA Engineering Authorized Representative, talks about why the FAA exists, how aircraft are certified, how companies show compliance, and how regulations shape aerospace careers.</p><p class="more">Food: Pizza will be provided for everyone who attends</p><p class="more"><a href="https://www.instagram.com/p/DgLpSzzhG40/">Original announcement</a></p>
+<p class="hosts"><a class="org" href="?org=AIAA">AIAA</a></p><p>Corey Marshall, Gulfstream lead engineer and FAA Engineering Authorized Representative, talks about why the FAA exists, how aircraft are certified, how companies show compliance, and how regulations shape aerospace careers.</p><p class="more">Food: Pizza will be provided for everyone who attends</p><p class="more"><a href="https://www.instagram.com/p/DgLpSzzhG40/">Original announcement</a></p>
 </div>
+</section>
+<section class="day">
 <h3>Tuesday, December 1</h3>
-<div class="event">
+<div class="event" data-orgs="Sigma Gamma Tau">
 <div class="title">Student-Professor Dinner</div>
 <p class="meta">6 PM to 9 PM · East Room at Pierpont Commons</p>
-<p class="hosts">Sigma Gamma Tau</p><p>Sigma Gamma Tau hosts a dinner for students and Aerospace professors in the East Room at Pierpont Commons.</p><p class="more">Food: Dinner</p><p class="more"><a href="https://docs.google.com/forms/d/e/1FAIpQLSem90aMOCM52sqxwz1dvc5fPskBQlqd8lRqxRuyrWUmGJRIUA/viewform?usp=header">Register</a></p><p class="more"><a href="https://www.instagram.com/p/DgYKeeWpP4j/">Original announcement</a></p>
+<p class="hosts"><a class="org" href="?org=Sigma%20Gamma%20Tau">Sigma Gamma Tau</a></p><p>Sigma Gamma Tau hosts a dinner for students and Aerospace professors in the East Room at Pierpont Commons.</p><p class="more">Food: Dinner</p><p class="more"><a href="https://docs.google.com/forms/d/e/1FAIpQLSem90aMOCM52sqxwz1dvc5fPskBQlqd8lRqxRuyrWUmGJRIUA/viewform?usp=header">Register</a></p><p class="more"><a href="https://www.instagram.com/p/DgYKeeWpP4j/">Original announcement</a></p>
 </div>
+</section>
+<section class="day">
 <h3>Friday, November 20</h3>
-<div class="event">
+<div class="event" data-orgs="WAA|Aerospace Department">
 <div class="title">Breakfast &amp; Breaking Barriers with Dr. Kathy Clark</div>
 <p class="meta">8 AM to 9 AM · FXB 3072</p>
-<p class="hosts">WAA, Aerospace Department</p><p>Breakfast and a discussion about embracing diversity in the field of aerospace with Dr. Kathy Clark, former NASA Chief Scientist, co-hosted by WAA and the Aerospace Department.</p><p class="more">Food: Breakfast</p><p class="more"><a href="https://www.instagram.com/p/Df0yIzrpNGe/">Original announcement</a></p>
+<p class="hosts"><a class="org" href="?org=WAA">WAA</a>, <a class="org" href="?org=Aerospace%20Department">Aerospace Department</a></p><p>Breakfast and a discussion about embracing diversity in the field of aerospace with Dr. Kathy Clark, former NASA Chief Scientist, co-hosted by WAA and the Aerospace Department.</p><p class="more">Food: Breakfast</p><p class="more"><a href="https://www.instagram.com/p/Df0yIzrpNGe/">Original announcement</a></p>
 </div>
+</section>
+<section class="day">
 <h3>Thursday, November 19</h3>
-<div class="event">
+<div class="event" data-orgs="AIAA|CLAWS|Khajra Rocketry">
 <div class="title">Thanksgiving Mixer</div>
 <p class="meta">5 PM to 6 PM · FXB Atrium</p>
-<p class="hosts">AIAA, CLAWS, Khajra Rocketry</p><p>A casual Thanksgiving mixer hosted by AIAA, CLAWS, and Khajra Rocketry to hang out with friends and have a treat.</p><p class="more">Food: Boba will be provided for all those who RSVP</p><p class="more"><a href="https://www.instagram.com/p/Df3D7N2ipX2/">Original announcement</a></p>
+<p class="hosts"><a class="org" href="?org=AIAA">AIAA</a>, <a class="org" href="?org=CLAWS">CLAWS</a>, <a class="org" href="?org=Khajra%20Rocketry">Khajra Rocketry</a></p><p>A casual Thanksgiving mixer hosted by AIAA, CLAWS, and Khajra Rocketry to hang out with friends and have a treat.</p><p class="more">Food: Boba will be provided for all those who RSVP</p><p class="more"><a href="https://www.instagram.com/p/Df3D7N2ipX2/">Original announcement</a></p>
 </div>
-<div class="event">
+<div class="event" data-orgs="BSA">
 <div class="title">Friendsgiving GBM</div>
 <p class="meta">7 PM to 9 PM · Ford Robotics Building RM 2300</p>
-<p class="hosts">BSA</p><p>Black Students in Aerospace invites readers to its Friendsgiving general body meeting with Jamaican Jerk Pit food and a potluck.</p><p class="more">Food: Jamaican Jerk Pit + Potluck</p><p class="more"><a href="https://www.instagram.com/p/Df0yOMnokoV/">Original announcement</a></p>
+<p class="hosts"><a class="org" href="?org=BSA">BSA</a></p><p>Black Students in Aerospace invites readers to its Friendsgiving general body meeting with Jamaican Jerk Pit food and a potluck.</p><p class="more">Food: Jamaican Jerk Pit + Potluck</p><p class="more"><a href="https://www.instagram.com/p/Df0yOMnokoV/">Original announcement</a></p>
 </div>
-<div class="event">
+<div class="event" data-orgs="BLiSS">
 <div class="title">BLendsgiving</div>
 <p class="meta">7:30 PM · Mason Hall 1401</p>
-<p class="hosts">BLiSS</p><p>A potluck-style BLendsgiving gathering where attendees list what they plan to bring on a sign-up sheet and games are provided.</p><p class="more">Food: Potluck style; attendees sign up for what they plan to bring.</p><p class="more"><a href="https://www.instagram.com/p/Df47omlx96-/">Original announcement</a></p>
+<p class="hosts"><a class="org" href="?org=BLiSS">BLiSS</a></p><p>A potluck-style BLendsgiving gathering where attendees list what they plan to bring on a sign-up sheet and games are provided.</p><p class="more">Food: Potluck style; attendees sign up for what they plan to bring.</p><p class="more"><a href="https://www.instagram.com/p/Df47omlx96-/">Original announcement</a></p>
 </div>
+</section>
+<section class="day">
 <h3>Thursday, November 12</h3>
-<div class="event">
+<div class="event" data-orgs="BSA|LUNA|UrBME">
 <div class="title">Egg Drop Challenge</div>
 <p class="meta">6 PM to 8 PM · FXB Atrium</p>
-<p class="hosts">BSA, LUNA, UrBME</p><p>An egg drop challenge hosted by BSA with LUNA and UrBME where participants try to protect their egg.</p><p class="more"><a href="https://www.instagram.com/p/Dfnnz88IpDl/">Original announcement</a></p>
+<p class="hosts"><a class="org" href="?org=BSA">BSA</a>, <a class="org" href="?org=LUNA">LUNA</a>, <a class="org" href="?org=UrBME">UrBME</a></p><p>An egg drop challenge hosted by BSA with LUNA and UrBME where participants try to protect their egg.</p><p class="more"><a href="https://www.instagram.com/p/Dfnnz88IpDl/">Original announcement</a></p>
 </div>
-<div class="event">
+<div class="event" data-orgs="Michigan Aviators">
 <div class="title">Guest Speaker: Chris Gordon</div>
 <p class="meta">6 PM · IOE 1680</p>
-<p class="hosts">Michigan Aviators</p><p>Chris Gordon, former U.S. Navy F-14 Tomcat pilot and current Wilson Center Director, will talk about his career in naval aviation.</p><p class="more">Food: Pizza!</p><p class="more"><a href="https://www.instagram.com/p/DfgKzdYMd2t/">Original announcement</a></p>
+<p class="hosts"><a class="org" href="?org=Michigan%20Aviators">Michigan Aviators</a></p><p>Chris Gordon, former U.S. Navy F-14 Tomcat pilot and current Wilson Center Director, will talk about his career in naval aviation.</p><p class="more">Food: Pizza!</p><p class="more"><a href="https://www.instagram.com/p/DfgKzdYMd2t/">Original announcement</a></p>
 </div>
-<div class="event">
+<div class="event" data-orgs="AIAA|WAA">
 <div class="title">Trivia Night</div>
 <p class="meta">6 PM to 8 PM · FXB 1109 (Boeing)</p>
-<p class="hosts">AIAA, WAA</p><p>AIAA and WAA host a trivia night with questions on aerospace, geography, 2026 recap and pop culture, open to teams and solo entries, with mystery prizes for top teams.</p><p class="more">Food: food will be provided for those who attend</p><p class="more"><a href="https://www.instagram.com/p/Dfn1_T9uhW2/">Original announcement</a></p>
+<p class="hosts"><a class="org" href="?org=AIAA">AIAA</a>, <a class="org" href="?org=WAA">WAA</a></p><p>AIAA and WAA host a trivia night with questions on aerospace, geography, 2026 recap and pop culture, open to teams and solo entries, with mystery prizes for top teams.</p><p class="more">Food: food will be provided for those who attend</p><p class="more"><a href="https://www.instagram.com/p/Dfn1_T9uhW2/">Original announcement</a></p>
 </div>
+</section>
+<section class="day">
 <h3>Wednesday, November 11</h3>
-<div class="event">
+<div class="event" data-orgs="Sigma Gamma Tau">
 <div class="title">Coffee Social</div>
 <p class="meta">4 PM to 5 PM · EECS 1311</p>
-<p class="hosts">Sigma Gamma Tau</p><p>Coffee social featuring Chillatte with free coffee and boba, an initiate check-in, and writing letters to your future self to open at graduation.</p><p class="more">Food: Free coffee &amp; boba from Chillate: peach mango popping boba, strawberry shortcake matcha, and pumpkin pie coffee</p><p class="more"><a href="https://www.instagram.com/p/DfQyKe5p1AP/">Original announcement</a></p>
+<p class="hosts"><a class="org" href="?org=Sigma%20Gamma%20Tau">Sigma Gamma Tau</a></p><p>Coffee social featuring Chillatte with free coffee and boba, an initiate check-in, and writing letters to your future self to open at graduation.</p><p class="more">Food: Free coffee &amp; boba from Chillate: peach mango popping boba, strawberry shortcake matcha, and pumpkin pie coffee</p><p class="more"><a href="https://www.instagram.com/p/DfQyKe5p1AP/">Original announcement</a></p>
 </div>
-<div class="event">
+<div class="event" data-orgs="AIAA|MathWorks">
 <div class="title">MATLAB Technical Skill Building Workshop</div>
 <p class="meta">6 PM to 7 PM · GFL224 (Caen Lab in Wilson Center Building)</p>
-<p class="hosts">AIAA, MathWorks</p><p>A MATLAB technical skills workshop based on the MATLAB Onramp, led by the MathWorks Campus Ambassador with experienced MATLAB users.</p><p class="more">Food: Food will be provided for those who attend.</p><p class="more"><a href="https://www.instagram.com/p/DffZj1biYkB/">Original announcement</a></p>
+<p class="hosts"><a class="org" href="?org=AIAA">AIAA</a>, <a class="org" href="?org=MathWorks">MathWorks</a></p><p>A MATLAB technical skills workshop based on the MATLAB Onramp, led by the MathWorks Campus Ambassador with experienced MATLAB users.</p><p class="more">Food: Food will be provided for those who attend.</p><p class="more"><a href="https://www.instagram.com/p/DffZj1biYkB/">Original announcement</a></p>
 </div>
+</section>
+<section class="day">
 <h3>Tuesday, November 10</h3>
-<div class="event">
+<div class="event" data-orgs="AIAA">
 <div class="title">Public Policy Minor Info Session</div>
 <p class="meta">7 PM to 8 PM · EECS 1008</p>
-<p class="hosts">AIAA</p><p>AIAA hosts Layla Kueffner, Ford BA Admissions Ambassador, to talk about the Ford School&#39;s Public Policy minor: what it covers, how it fits with engineering, and how to apply.</p><p class="more">Food: Pizza will be provided for those who attend.</p><p class="more"><a href="https://www.instagram.com/p/DffZUV7C39W/">Original announcement</a></p>
+<p class="hosts"><a class="org" href="?org=AIAA">AIAA</a></p><p>AIAA hosts Layla Kueffner, Ford BA Admissions Ambassador, to talk about the Ford School&#39;s Public Policy minor: what it covers, how it fits with engineering, and how to apply.</p><p class="more">Food: Pizza will be provided for those who attend.</p><p class="more"><a href="https://www.instagram.com/p/DffZUV7C39W/">Original announcement</a></p>
 </div>
+</section>
+<section class="day">
 <h3>Tuesday, October 27</h3>
-<div class="event">
+<div class="event" data-orgs="WAA">
 <div class="title">Backpacking with WAA!</div>
 <p class="meta">6 PM to 7:30 PM · FXB Student Lounge</p>
-<p class="hosts">WAA</p><p>Drop-in session to pick out winter classes, get advice from upperclassmen, and plan out schedules.</p><p class="more">Food: There will be snacks!!</p><p class="more"><a href="https://www.instagram.com/p/De-mqtOJpSD/">Original announcement</a></p>
+<p class="hosts"><a class="org" href="?org=WAA">WAA</a></p><p>Drop-in session to pick out winter classes, get advice from upperclassmen, and plan out schedules.</p><p class="more">Food: There will be snacks!!</p><p class="more"><a href="https://www.instagram.com/p/De-mqtOJpSD/">Original announcement</a></p>
 </div>
+</section>
+<p class="meta empty-filter" hidden>None from this organization.</p>
 </details>
+</section>
 <h2>Calendar</h2>
 <iframe src="https://calendar.google.com/calendar/embed?src=c_3381a2ca160858ea3ea335fff5da05e731acbfdabb2cfc0a709e1dcf132a1f1f%40group.calendar.google.com&amp;ctz=America%2FDetroit&amp;mode=AGENDA" title="Calendar of events" loading="lazy"></iframe>
 
@@ -154,5 +211,39 @@ footer { margin-top: 2.5rem; font-size: .85rem; color: var(--muted); border-top:
 <p>Events are gathered from student organizations' public Instagram posts and Happening @ Michigan, and checked by a person before they appear here. Details can change: check the original announcement before you go.</p>
 <p>Updated Monday December 7, 2026.</p>
 </footer>
+<script>
+(function () {
+  var box = document.getElementById("filter");
+  if (!box) return;
+  var select = document.getElementById("org-filter");
+  var status = document.getElementById("filter-status");
+  var has = function (el, org) { return (el.getAttribute("data-orgs") || "").split("|").indexOf(org) >= 0; };
+  function apply(org) {
+    document.querySelectorAll(".event").forEach(function (ev) {
+      ev.hidden = !!org && !has(ev, org);
+      ev.querySelectorAll("li[data-orgs]").forEach(function (li) { li.hidden = !!org && !has(li, org); });
+    });
+    document.querySelectorAll("section.day").forEach(function (day) {
+      day.hidden = !day.querySelector(".event:not([hidden])");
+    });
+    document.querySelectorAll("section.group").forEach(function (group) {
+      var empty = group.querySelector(".empty-filter");
+      if (empty) empty.hidden = !org || !!group.querySelector(".event:not([hidden])");
+    });
+    var shown = document.querySelectorAll(".event:not([hidden])").length;
+    status.textContent = org ? shown + " listed, including past events" : "";
+    var url = new URL(window.location.href);
+    if (org) { url.searchParams.set("org", org); } else { url.searchParams.delete("org"); }
+    window.history.replaceState(null, "", url);
+  }
+  box.hidden = false;
+  select.addEventListener("change", function () { apply(select.value); });
+  var wanted = new URL(window.location.href).searchParams.get("org");
+  if (wanted && Array.prototype.some.call(select.options, function (o) { return o.value === wanted; })) {
+    select.value = wanted;
+  }
+  apply(select.value);
+})();
+</script>
 </body>
 </html>
