@@ -1,0 +1,10 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//aero-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerospace student events (prototype)
+X-WR-TIMEZONE:America/Detroit
+X-WR-CALDESC:Prototype for testing. Not an official University of Michigan 
+ or Aerospace Engineering publication.
+END:VCALENDAR

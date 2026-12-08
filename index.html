@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Aerospace Student Events (prototype)</title>
+<style>
+:root { color-scheme: light dark; --muted: #666; --line: #ddd; --accent: #2a5db0; --warn: #a33; }
+@media (prefers-color-scheme: dark) { :root { --muted: #aaa; --line: #444; --accent: #8ab4f8; --warn: #f28b82; } }
+body { font: 16px/1.5 -apple-system, system-ui, "Segoe UI", sans-serif; margin: 0 auto; max-width: 46rem; padding: 0 1rem 3rem; }
+header { padding: 1.2rem 0 .4rem; border-bottom: 1px solid var(--line); }
+h1 { font-size: 1.5rem; margin: 0 0 .2rem; }
+.banner { font-size: .85rem; color: var(--muted); margin: .3rem 0 0; }
+.subscribe { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+.subscribe a { border: 1px solid var(--line); border-radius: 6px; padding: .35rem .7rem; text-decoration: none; color: var(--accent); font-size: .95rem; }
+h2 { font-size: 1.15rem; margin: 2rem 0 .3rem; }
+h3 { font-size: 1rem; margin: 1.4rem 0 .2rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .03em; }
+.event { border-top: 1px solid var(--line); padding: .7rem 0; }
+.title { font-weight: 600; font-size: 1.05rem; }
+.cancelled .title { text-decoration: line-through; }
+.status { color: var(--warn); font-weight: 600; }
+.meta, .hosts, .more { color: var(--muted); font-size: .93rem; }
+.event p { margin: .25rem 0; }
+.event ul { margin: .25rem 0; padding-left: 1.1rem; }
+a { color: var(--accent); }
+iframe { width: 100%; height: 30rem; border: 1px solid var(--line); border-radius: 6px; }
+footer { margin-top: 2.5rem; font-size: .85rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: .8rem; }
+</style>
+</head>
+<body>
+<header>
+<h1>Aerospace Student Events (prototype)</h1>
+<p class="banner">Prototype for testing. Not an official University of Michigan or Aerospace Engineering publication.</p>
+</header>
+
+<nav class="subscribe"><a href="https://calendar.google.com/calendar/u/0/r?cid=c_3381a2ca160858ea3ea335fff5da05e731acbfdabb2cfc0a709e1dcf132a1f1f%40group.calendar.google.com">Add to Google Calendar</a>
+<a href="webcal://jwcutler.github.io/um-aero-event-site/events.ics">Subscribe in Apple Calendar or Outlook</a>
+<a href="events.ics">Download events.ics</a>
+<a href="events.json">events.json</a>
+</nav>
+
+<h2>This week</h2><p class="meta">No approved events in the next seven days.</p>
+<h2>Calendar</h2>
+<iframe src="https://calendar.google.com/calendar/embed?src=c_3381a2ca160858ea3ea335fff5da05e731acbfdabb2cfc0a709e1dcf132a1f1f%40group.calendar.google.com&amp;ctz=America%2FDetroit&amp;mode=AGENDA" title="Calendar of events" loading="lazy"></iframe>
+
+<footer>
+<p>Events are gathered from student organizations' public Instagram posts and Happening @ Michigan, and checked by a person before they appear here. Details can change: check the original announcement before you go.</p>
+<p>Updated Monday December 07, 2026 at 08:53 PM (America/Detroit).</p>
+</footer>
+</body>
+</html>
