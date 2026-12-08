@@ -221,11 +221,28 @@ URL:https://www.instagram.com/p/DgYKeeWpP4j/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:c37e780ba5f343c281d09963be372035@aero-events.prototype
+UID:9bc3b06e8a6545a98ae4160c6bf7c7f6@aero-events.prototype
 DTSTAMP:20261208T021758Z
 LAST-MODIFIED:20261208T021758Z
 DTSTART:20261202T230000Z
 DTEND:20261203T000000Z
+SUMMARY:CANCELLED: WAA Townhall
+DESCRIPTION:This event has been cancelled.\nHosted by WAA\nEnd-of-semester 
+ Townhall with a semester recap\, free dinner\, merch handout and pickup\, 
+ and elections for the next WAA Board.\nFood: free dinner\nOriginal announc
+ ement:\nhttps://www.instagram.com/p/DgVzbLnpgYl/\nDetails may change\; che
+ ck the original announcement.\nPrototype for testing. Not an official Univ
+ ersity of Michigan or Aerospace Engineering publication.
+LOCATION:FRB 1060
+URL:https://www.instagram.com/p/DgVzbLnpgYl/
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:c37e780ba5f343c281d09963be372035@aero-events.prototype
+DTSTAMP:20261208T021758Z
+LAST-MODIFIED:20261208T021758Z
+DTSTART:20261202T233000Z
+DTEND:20261203T003000Z
 SUMMARY:Aircraft Certification and Compliance
 DESCRIPTION:Hosted by AIAA\nCorey Marshall\, Gulfstream lead engineer and F
  AA Engineering Authorized Representative\, talks about why the FAA exists\
@@ -237,23 +254,6 @@ DESCRIPTION:Hosted by AIAA\nCorey Marshall\, Gulfstream lead engineer and F
  g publication.
 LOCATION:FXB 1032
 URL:https://www.instagram.com/p/DgLpSzzhG40/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:9bc3b06e8a6545a98ae4160c6bf7c7f6@aero-events.prototype
-DTSTAMP:20261208T021758Z
-LAST-MODIFIED:20261208T021758Z
-DTSTART:20261202T230000Z
-DTEND:20261203T000000Z
-SUMMARY:WAA Townhall
-DESCRIPTION:Hosted by WAA\nEnd-of-semester Townhall with a semester recap\,
-  free dinner\, merch handout and pickup\, and elections for the next WAA B
- oard.\nFood: free dinner\nOriginal announcement:\nhttps://www.instagram.co
- m/p/DgVzbLnpgYl/\nDetails may change\; check the original announcement.\nP
- rototype for testing. Not an official University of Michigan or Aerospace 
- Engineering publication.
-LOCATION:FRB 1060
-URL:https://www.instagram.com/p/DgVzbLnpgYl/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
