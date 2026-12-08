@@ -7,4 +7,304 @@ X-WR-CALNAME:Aerospace student events (prototype)
 X-WR-TIMEZONE:America/Detroit
 X-WR-CALDESC:Prototype for testing. Not an official University of Michigan 
  or Aerospace Engineering publication.
+BEGIN:VEVENT
+UID:b3bdf485d71c41ad997c3c6a6e72b8e9@aero-events.prototype
+DTSTAMP:20261208T021849Z
+LAST-MODIFIED:20261208T021225Z
+DTSTART:20261207T170000Z
+DTEND:20261207T180000Z
+SUMMARY:Measuring and Moving with Light: From Laser Sensing to Space Propul
+ sion: Christopher M. Limbach\, Assistant Professor in Aerospace Engineerin
+ g\, University of Michigan
+DESCRIPTION:Hosted by Applied Physics\, Department of Physics\nLecture / Di
+ scussion\nOriginal announcement:\nhttp://events.umich.edu/event/155299\nDe
+ tails may change\; check the original announcement.\nPrototype for testing
+ . Not an official University of Michigan or Aerospace Engineering publicat
+ ion.
+LOCATION:West Hall\, 340
+URL:http://events.umich.edu/event/155299
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:44b34794980a4d10a030da203eb7bbbc@aero-events.prototype
+DTSTAMP:20261208T021849Z
+LAST-MODIFIED:20261208T021758Z
+DTSTART:20261111T000000Z
+DTEND:20261111T010000Z
+SUMMARY:Public Policy Minor Info Session
+DESCRIPTION:Hosted by AIAA\nAIAA hosts Layla Kueffner\, Ford BA Admissions 
+ Ambassador\, to talk about the Ford School's Public Policy minor: what it 
+ covers\, how it fits with engineering\, and how to apply.\nFood: Pizza wil
+ l be provided for those who attend.\nOriginal announcement:\nhttps://www.i
+ nstagram.com/p/DffZUV7C39W/\nDetails may change\; check the original annou
+ ncement.\nPrototype for testing. Not an official University of Michigan or
+  Aerospace Engineering publication.
+LOCATION:EECS 1008
+URL:https://www.instagram.com/p/DffZUV7C39W/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d23623265f99490fb230c9c37c4a8948@aero-events.prototype
+DTSTAMP:20261208T021849Z
+LAST-MODIFIED:20261208T021758Z
+DTSTART:20261111T210000Z
+DTEND:20261111T220000Z
+SUMMARY:Coffee Social
+DESCRIPTION:Hosted by Sigma Gamma Tau\nCoffee social featuring Chillatte wi
+ th free coffee and boba\, an initiate check-in\, and writing letters to yo
+ ur future self to open at graduation.\nFood: Free coffee & boba from Chill
+ ate: peach mango popping boba\, strawberry shortcake matcha\, and pumpkin 
+ pie coffee\nOriginal announcement:\nhttps://www.instagram.com/p/DfQyKe5p1A
+ P/\nDetails may change\; check the original announcement.\nPrototype for t
+ esting. Not an official University of Michigan or Aerospace Engineering pu
+ blication.
+LOCATION:EECS 1311
+URL:https://www.instagram.com/p/DfQyKe5p1AP/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:469be1c0515f4107a9eb5d1a48c68883@aero-events.prototype
+DTSTAMP:20261208T021849Z
+LAST-MODIFIED:20261208T021758Z
+DTSTART:20261111T230000Z
+DTEND:20261112T000000Z
+SUMMARY:MATLAB Technical Skill Building Workshop
+DESCRIPTION:Hosted by AIAA\, MathWorks\nA MATLAB technical skills workshop 
+ based on the MATLAB Onramp\, led by the MathWorks Campus Ambassador with e
+ xperienced MATLAB users.\nFood: Food will be provided for those who attend
+ .\nOriginal announcement:\nhttps://www.instagram.com/p/DffZj1biYkB/\nDetai
+ ls may change\; check the original announcement.\nPrototype for testing. N
+ ot an official University of Michigan or Aerospace Engineering publication
+ .
+LOCATION:GFL224 (Caen Lab in Wilson Center Building)
+URL:https://www.instagram.com/p/DffZj1biYkB/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:31c0e28230644f148bb01b95755fa41e@aero-events.prototype
+DTSTAMP:20261208T021849Z
+LAST-MODIFIED:20261208T021758Z
+DTSTART:20261112T230000Z
+DTEND:20261113T010000Z
+SUMMARY:Egg Drop Challenge
+DESCRIPTION:Hosted by BSA\, LUNA\, UrBME\nAn egg drop challenge hosted by B
+ SA with LUNA and UrBME where participants try to protect their egg.\nOrigi
+ nal announcement:\nhttps://www.instagram.com/p/Dfnnz88IpDl/\nDetails may c
+ hange\; check the original announcement.\nPrototype for testing. Not an of
+ ficial University of Michigan or Aerospace Engineering publication.
+LOCATION:FXB Atrium
+URL:https://www.instagram.com/p/Dfnnz88IpDl/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c267ff47987e497496610cd2560989d8@aero-events.prototype
+DTSTAMP:20261208T021849Z
+LAST-MODIFIED:20261208T021758Z
+DTSTART:20261112T230000Z
+DTEND:20261113T000000Z
+SUMMARY:Guest Speaker: Chris Gordon
+DESCRIPTION:Hosted by Michigan Aviators\nChris Gordon\, former U.S. Navy F-
+ 14 Tomcat pilot and current Wilson Center Director\, will talk about his c
+ areer in naval aviation.\nFood: Pizza!\nEnd time not announced\; shown as 
+ one hour.\nOriginal announcement:\nhttps://www.instagram.com/p/DfgKzdYMd2t
+ /\nDetails may change\; check the original announcement.\nPrototype for te
+ sting. Not an official University of Michigan or Aerospace Engineering pub
+ lication.
+LOCATION:IOE 1680
+URL:https://www.instagram.com/p/DfgKzdYMd2t/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b5bb3cc000624188aefad0edfba1c9ba@aero-events.prototype
+DTSTAMP:20261208T021849Z
+LAST-MODIFIED:20261208T021758Z
+DTSTART:20261112T230000Z
+DTEND:20261113T010000Z
+SUMMARY:Trivia Night
+DESCRIPTION:Hosted by AIAA\, WAA\nAIAA and WAA host a trivia night with que
+ stions on aerospace\, geography\, 2026 recap and pop culture\, open to tea
+ ms and solo entries\, with mystery prizes for top teams.\nFood: food will 
+ be provided for those who attend\nOriginal announcement:\nhttps://www.inst
+ agram.com/p/Dfn1_T9uhW2/\nDetails may change\; check the original announce
+ ment.\nPrototype for testing. Not an official University of Michigan or Ae
+ rospace Engineering publication.
+LOCATION:FXB 1109 (Boeing)
+URL:https://www.instagram.com/p/Dfn1_T9uhW2/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3c08ca9cce7e46a7a540fcfb87eaf229@aero-events.prototype
+DTSTAMP:20261208T021849Z
+LAST-MODIFIED:20261208T021758Z
+DTSTART:20261119T220000Z
+DTEND:20261119T230000Z
+SUMMARY:Thanksgiving Mixer
+DESCRIPTION:Hosted by AIAA\, CLAWS\, Khajra Rocketry\nA casual Thanksgiving
+  mixer hosted by AIAA\, CLAWS\, and Khajra Rocketry to hang out with frien
+ ds and have a treat.\nFood: Boba will be provided for all those who RSVP\n
+ Original announcement:\nhttps://www.instagram.com/p/Df3D7N2ipX2/\nDetails 
+ may change\; check the original announcement.\nPrototype for testing. Not 
+ an official University of Michigan or Aerospace Engineering publication.
+LOCATION:FXB Atrium
+URL:https://www.instagram.com/p/Df3D7N2ipX2/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:186d34d5dfcd43c6b50edfb116c09041@aero-events.prototype
+DTSTAMP:20261208T021849Z
+LAST-MODIFIED:20261208T021758Z
+DTSTART:20261120T000000Z
+DTEND:20261120T020000Z
+SUMMARY:Friendsgiving GBM
+DESCRIPTION:Hosted by BSA\nBlack Students in Aerospace invites readers to i
+ ts Friendsgiving general body meeting with Jamaican Jerk Pit food and a po
+ tluck.\nFood: Jamaican Jerk Pit + Potluck\nOriginal announcement:\nhttps:/
+ /www.instagram.com/p/Df0yOMnokoV/\nDetails may change\; check the original
+  announcement.\nPrototype for testing. Not an official University of Michi
+ gan or Aerospace Engineering publication.
+LOCATION:Ford Robotics Building RM 2300
+URL:https://www.instagram.com/p/Df0yOMnokoV/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a99daa0a69c64802ab27b11fea094eb1@aero-events.prototype
+DTSTAMP:20261208T021849Z
+LAST-MODIFIED:20261208T021758Z
+DTSTART:20261120T003000Z
+DTEND:20261120T013000Z
+SUMMARY:BLendsgiving
+DESCRIPTION:Hosted by BLiSS\nA potluck-style BLendsgiving gathering where a
+ ttendees list what they plan to bring on a sign-up sheet and games are pro
+ vided.\nFood: Potluck style\; attendees sign up for what they plan to brin
+ g.\nEnd time not announced\; shown as one hour.\nOriginal announcement:\nh
+ ttps://www.instagram.com/p/Df47omlx96-/\nDetails may change\; check the or
+ iginal announcement.\nPrototype for testing. Not an official University of
+  Michigan or Aerospace Engineering publication.
+LOCATION:Mason Hall 1401
+URL:https://www.instagram.com/p/Df47omlx96-/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ddbdb5669ffa4902b9aeaf7f411f88f2@aero-events.prototype
+DTSTAMP:20261208T021849Z
+LAST-MODIFIED:20261208T021758Z
+DTSTART:20261120T130000Z
+DTEND:20261120T140000Z
+SUMMARY:Breakfast & Breaking Barriers with Dr. Kathy Clark
+DESCRIPTION:Hosted by WAA\, Aerospace Department\nBreakfast and a discussio
+ n about embracing diversity in the field of aerospace with Dr. Kathy Clark
+ \, former NASA Chief Scientist\, co-hosted by WAA and the Aerospace Depart
+ ment.\nFood: Breakfast\nOriginal announcement:\nhttps://www.instagram.com/
+ p/Df0yIzrpNGe/\nDetails may change\; check the original announcement.\nPro
+ totype for testing. Not an official University of Michigan or Aerospace En
+ gineering publication.
+LOCATION:FXB 3072
+URL:https://www.instagram.com/p/Df0yIzrpNGe/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c61d8c17184742ffb154d430f0afce03@aero-events.prototype
+DTSTAMP:20261208T021849Z
+LAST-MODIFIED:20261208T021758Z
+DTSTART:20261201T230000Z
+DTEND:20261202T020000Z
+SUMMARY:Student-Professor Dinner
+DESCRIPTION:Hosted by Sigma Gamma Tau\nSigma Gamma Tau hosts a dinner for s
+ tudents and Aerospace professors in the East Room at Pierpont Commons.\nFo
+ od: Dinner\nRegister: https://docs.google.com/forms/d/e/1FAIpQLSem90aMOCM5
+ 2sqxwz1dvc5fPskBQlqd8lRqxRuyrWUmGJRIUA/viewform?usp=header\nOriginal annou
+ ncement:\nhttps://www.instagram.com/p/DgYKeeWpP4j/\nDetails may change\; c
+ heck the original announcement.\nPrototype for testing. Not an official Un
+ iversity of Michigan or Aerospace Engineering publication.
+LOCATION:East Room at Pierpont Commons
+URL:https://www.instagram.com/p/DgYKeeWpP4j/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c37e780ba5f343c281d09963be372035@aero-events.prototype
+DTSTAMP:20261208T021849Z
+LAST-MODIFIED:20261208T021758Z
+DTSTART:20261202T230000Z
+DTEND:20261203T000000Z
+SUMMARY:Aircraft Certification and Compliance
+DESCRIPTION:Hosted by AIAA\nCorey Marshall\, Gulfstream lead engineer and F
+ AA Engineering Authorized Representative\, talks about why the FAA exists\
+ , how aircraft are certified\, how companies show compliance\, and how reg
+ ulations shape aerospace careers.\nFood: Pizza will be provided for everyo
+ ne who attends\nOriginal announcement:\nhttps://www.instagram.com/p/DgLpSz
+ zhG40/\nDetails may change\; check the original announcement.\nPrototype f
+ or testing. Not an official University of Michigan or Aerospace Engineerin
+ g publication.
+LOCATION:FXB 1032
+URL:https://www.instagram.com/p/DgLpSzzhG40/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9bc3b06e8a6545a98ae4160c6bf7c7f6@aero-events.prototype
+DTSTAMP:20261208T021849Z
+LAST-MODIFIED:20261208T021758Z
+DTSTART:20261202T230000Z
+DTEND:20261203T000000Z
+SUMMARY:WAA Townhall
+DESCRIPTION:Hosted by WAA\nEnd-of-semester Townhall with a semester recap\,
+  free dinner\, merch handout and pickup\, and elections for the next WAA B
+ oard.\nFood: free dinner\nOriginal announcement:\nhttps://www.instagram.co
+ m/p/DgVzbLnpgYl/\nDetails may change\; check the original announcement.\nP
+ rototype for testing. Not an official University of Michigan or Aerospace 
+ Engineering publication.
+LOCATION:FRB 1060
+URL:https://www.instagram.com/p/DgVzbLnpgYl/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:94d508db7cc84772b49d355358b377ad@aero-events.prototype
+DTSTAMP:20261208T021849Z
+LAST-MODIFIED:20261208T021758Z
+DTSTART:20261203T233000Z
+DTEND:20261204T003000Z
+SUMMARY:LUNA Movie Night
+DESCRIPTION:Hosted by LUNA\nLUNA hosts a cozy end-of-semester movie night w
+ ith hot chocolate\, snacks\, and a film.\nFood: hot chocolate\, snacks\; w
+ inter-season treats\nEnd time not announced\; shown as one hour.\nOriginal
+  announcement:\nhttps://www.instagram.com/p/DgX1rM_herq/\nDetails may chan
+ ge\; check the original announcement.\nPrototype for testing. Not an offic
+ ial University of Michigan or Aerospace Engineering publication.
+LOCATION:1005 DOW
+URL:https://www.instagram.com/p/DgX1rM_herq/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7bad209ce1c447d5812361762daf38e3@aero-events.prototype
+DTSTAMP:20261208T021849Z
+LAST-MODIFIED:20261208T021758Z
+DTSTART:20261204T000000Z
+DTEND:20261204T020000Z
+SUMMARY:Christmas GBM
+DESCRIPTION:Hosted by BSA\nBlack Students in Aerospace's holiday general bo
+ dy meeting with food\, games\, and holiday music.\nFood: COME ENJOY SOME F
+ OOD\, GAMES\, AND HOLIDAY MUSIC WITH US\nOriginal announcement:\nhttps://w
+ ww.instagram.com/p/DgdZb6XhLVo/\nDetails may change\; check the original a
+ nnouncement.\nPrototype for testing. Not an official University of Michiga
+ n or Aerospace Engineering publication.
+LOCATION:IOE 1680
+URL:https://www.instagram.com/p/DgdZb6XhLVo/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7eb630c6d0794b93a43ab98a69d6b687@aero-events.prototype
+DTSTAMP:20261208T021849Z
+LAST-MODIFIED:20261208T021758Z
+DTSTART:20261204T130000Z
+DTEND:20261204T140000Z
+SUMMARY:Breakfast & Breaking Barriers with Brittany Telander
+DESCRIPTION:Hosted by WAA\nThe last Breakfast and Breaking Barriers of the 
+ semester features Brittany Telander\, Executive Director of the Aerospace 
+ Industry Association of Michigan Foundation.\nOriginal announcement:\nhttp
+ s://www.instagram.com/p/DgdXi0lJJ-v/\nDetails may change\; check the origi
+ nal announcement.\nPrototype for testing. Not an official University of Mi
+ chigan or Aerospace Engineering publication.
+LOCATION:FXB 3072
+URL:https://www.instagram.com/p/DgdXi0lJJ-v/
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
